@@ -15,7 +15,6 @@ function HomePage() {
         let {data:{data}} = await axios.get(
           "https://eventsphere-server-mfdb.onrender.com/api/events/featured",
         );
-        console.log(data);
         setFeatuedEvents(data);
       } catch (error) {} finally{
         setisLoading(false)
