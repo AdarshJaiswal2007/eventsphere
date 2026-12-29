@@ -1,9 +1,9 @@
 import React, { useEffect, useState } from 'react'
 import useEmblaCarousel from 'embla-carousel-react'
 import Autoplay from 'embla-carousel-autoplay'
-import { Button } from './ui/button';
+import { Button } from '../ui/button';
 import { ArrowRight, Calendar, ChevronLeft, ChevronRight, MapPin, Sparkles } from 'lucide-react';
-import { Badge } from './ui/badge';
+import { Badge } from '../ui/badge';
 import { Link } from 'react-router';
 import { formatEventDate, formatPrice } from '@/lib/utils';
 
