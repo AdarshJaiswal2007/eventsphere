@@ -1,5 +1,5 @@
 import { formatEventDate, formatPrice } from "@/lib/utils";
-import { Bookmark, Calculator, Calendar } from "lucide-react";
+import { Bookmark, Calendar } from "lucide-react";
 import { Link } from "react-router";
 
 export default function EventCard({ event }) {
